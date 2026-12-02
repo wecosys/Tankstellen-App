@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:57:39+02:00",
+  "updatedAt": "2026-12-02T08:00:50+02:00",
   "fx": {
     "eurCzk": 24.36,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -46,7 +46,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-02T07:57:39+02:00"
+        "updatedAt": "2026-12-02T08:00:50+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -121,6 +121,16 @@
             "diesel": 2.079
           },
           {
+            "name": "Freie Tankstelle",
+            "town": "Schönheide",
+            "lat": 50.50367,
+            "lng": 12.50377,
+            "plz": "8304",
+            "e10": 1.879,
+            "e5": 1.899,
+            "diesel": 2.119
+          },
+          {
             "name": "bft",
             "town": "Auerbach",
             "lat": 50.5065,
@@ -139,15 +149,6 @@
             "e10": 1.759,
             "e5": 1.819,
             "diesel": 2.009
-          },
-          {
-            "name": "Freie Tankstelle",
-            "town": "Rodewisch",
-            "lat": 50.5236,
-            "lng": 12.39545,
-            "plz": "8228",
-            "e5": 1.849,
-            "diesel": 2.059
           }
         ],
         "plzStations": [
@@ -323,7 +324,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-02T07:57:39+02:00"
+        "updatedAt": "2026-12-02T08:00:50+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -455,7 +456,7 @@
             "diesel": 42.7
           }
         ],
-        "updatedAt": "2026-12-02T07:57:39+02:00"
+        "updatedAt": "2026-12-02T08:00:50+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -629,7 +630,7 @@
             "diesel": 41.9
           }
         ],
-        "updatedAt": "2026-12-02T07:57:39+02:00"
+        "updatedAt": "2026-12-02T08:00:50+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -705,6 +706,16 @@
             "diesel": 2.039
           },
           {
+            "name": "Supermarkt",
+            "town": "Pirna",
+            "lat": 50.98086,
+            "lng": 13.94946,
+            "plz": "1796",
+            "e10": 1.759,
+            "e5": 1.819,
+            "diesel": 1.999
+          },
+          {
             "name": "JET",
             "town": "PIRNA",
             "lat": 50.98133,
@@ -723,16 +734,6 @@
             "e10": 1.749,
             "e5": 1.809,
             "diesel": 1.999
-          },
-          {
-            "name": "ARAL",
-            "town": "Rathmannsdorf",
-            "lat": 50.92352,
-            "lng": 14.13471,
-            "plz": "1814",
-            "e10": 1.779,
-            "e5": 1.839,
-            "diesel": 2.029
           }
         ]
       }
@@ -804,7 +805,7 @@
             "diesel": 40.9
           }
         ],
-        "updatedAt": "2026-12-02T07:57:39+02:00"
+        "updatedAt": "2026-12-02T08:00:50+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -2070,10 +2071,10 @@
             "diesel": 43.54
           },
           "de": {
-            "e10": 1.756,
-            "e5": 1.829,
-            "premium": 1.886,
-            "diesel": 2.059
+            "e10": 1.772,
+            "e5": 1.834,
+            "premium": 1.901,
+            "diesel": 2.065
           },
           "fx": {
             "eurCzk": 24.36
@@ -5292,10 +5293,10 @@
             "diesel": 41.583
           },
           "de": {
-            "e10": 1.761,
-            "e5": 1.818,
-            "premium": 1.891,
-            "diesel": 2.014
+            "e10": 1.759,
+            "e5": 1.816,
+            "premium": 1.889,
+            "diesel": 2.011
           },
           "fx": {
             "eurCzk": 24.36
