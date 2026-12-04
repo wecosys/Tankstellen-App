@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:59:23+02:00",
+  "updatedAt": "2026-12-04T08:00:48+02:00",
   "fx": {
     "eurCzk": 24.33,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -46,7 +46,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-04T07:59:23+02:00"
+        "updatedAt": "2026-12-04T08:00:48+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -58,8 +58,8 @@
             "lat": 50.36543,
             "lng": 12.46842,
             "plz": "8248",
-            "e10": 1.839,
-            "e5": 1.899,
+            "e10": 1.829,
+            "e5": 1.889,
             "diesel": 2.079
           },
           {
@@ -121,6 +121,16 @@
             "diesel": 2.099
           },
           {
+            "name": "Freie Tankstelle",
+            "town": "Schönheide",
+            "lat": 50.50367,
+            "lng": 12.50377,
+            "plz": "8304",
+            "e10": 1.959,
+            "e5": 1.979,
+            "diesel": 2.139
+          },
+          {
             "name": "bft",
             "town": "Auerbach",
             "lat": 50.5065,
@@ -139,15 +149,6 @@
             "e10": 1.809,
             "e5": 1.869,
             "diesel": 2.099
-          },
-          {
-            "name": "Freie Tankstelle",
-            "town": "Rodewisch",
-            "lat": 50.5236,
-            "lng": 12.39545,
-            "plz": "8228",
-            "e5": 1.909,
-            "diesel": 2.059
           }
         ],
         "plzStations": [
@@ -322,7 +323,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-04T07:59:23+02:00"
+        "updatedAt": "2026-12-04T08:00:48+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -454,7 +455,7 @@
             "diesel": 43.1
           }
         ],
-        "updatedAt": "2026-12-04T07:59:23+02:00"
+        "updatedAt": "2026-12-04T08:00:48+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -628,7 +629,7 @@
             "diesel": 41.9
           }
         ],
-        "updatedAt": "2026-12-04T07:59:23+02:00"
+        "updatedAt": "2026-12-04T08:00:48+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -704,6 +705,16 @@
             "diesel": 2.079
           },
           {
+            "name": "Supermarkt",
+            "town": "Pirna",
+            "lat": 50.98086,
+            "lng": 13.94946,
+            "plz": "1796",
+            "e10": 1.879,
+            "e5": 1.939,
+            "diesel": 2.109
+          },
+          {
             "name": "JET",
             "town": "PIRNA",
             "lat": 50.98133,
@@ -722,16 +733,6 @@
             "e10": 1.849,
             "e5": 1.909,
             "diesel": 2.099
-          },
-          {
-            "name": "ARAL",
-            "town": "Rathmannsdorf",
-            "lat": 50.92352,
-            "lng": 14.13471,
-            "plz": "1814",
-            "e10": 1.909,
-            "e5": 1.969,
-            "diesel": 2.139
           }
         ]
       }
@@ -803,7 +804,7 @@
             "diesel": 40.9
           }
         ],
-        "updatedAt": "2026-12-04T07:59:23+02:00"
+        "updatedAt": "2026-12-04T08:00:48+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -987,9 +988,9 @@
             "lat": 51.14359,
             "lng": 14.44006,
             "plz": "2692",
-            "e10": 1.869,
-            "e5": 1.929,
-            "diesel": 2.099
+            "e10": 1.849,
+            "e5": 1.909,
+            "diesel": 2.079
           },
           {
             "name": "ARAL",
@@ -2069,10 +2070,10 @@
             "diesel": 43.54
           },
           "de": {
-            "e10": 1.863,
-            "e5": 1.933,
-            "premium": 1.993,
-            "diesel": 2.09
+            "e10": 1.874,
+            "e5": 1.939,
+            "premium": 2.004,
+            "diesel": 2.098
           },
           "fx": {
             "eurCzk": 24.33
@@ -5291,10 +5292,10 @@
             "diesel": 41.59
           },
           "de": {
-            "e10": 1.863,
-            "e5": 1.917,
-            "premium": 1.993,
-            "diesel": 2.106
+            "e10": 1.86,
+            "e5": 1.914,
+            "premium": 1.99,
+            "diesel": 2.103
           },
           "fx": {
             "eurCzk": 24.33
