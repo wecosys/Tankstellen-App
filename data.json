@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:36:50+02:00",
+  "updatedAt": "2026-12-09T04:43:05+02:00",
   "fx": {
     "eurCzk": 24.48,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -46,7 +46,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-09T00:36:50+02:00"
+        "updatedAt": "2026-12-09T04:43:05+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -223,7 +223,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-09T00:36:50+02:00"
+        "updatedAt": "2026-12-09T04:43:05+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -355,7 +355,7 @@
             "diesel": 43.2
           }
         ],
-        "updatedAt": "2026-12-09T00:36:50+02:00"
+        "updatedAt": "2026-12-09T04:43:05+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -530,7 +530,7 @@
             "diesel": 41.9
           }
         ],
-        "updatedAt": "2026-12-09T00:36:50+02:00"
+        "updatedAt": "2026-12-09T04:43:05+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -695,22 +695,12 @@
             "diesel": 40.9
           }
         ],
-        "updatedAt": "2026-12-09T00:36:50+02:00"
+        "updatedAt": "2026-12-09T04:43:05+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
         "provisional": false,
         "stations": [
-          {
-            "name": "ARAL",
-            "town": "Zittau",
-            "lat": 50.89385,
-            "lng": 14.80181,
-            "plz": "2763",
-            "e10": 1.809,
-            "e5": 1.869,
-            "diesel": 2.069
-          },
           {
             "name": "Esso",
             "town": "Zittau-Hirschfelde",
@@ -6147,10 +6137,10 @@
             "diesel": 41.239
           },
           "de": {
-            "e10": 1.799,
-            "e5": 1.849,
-            "premium": 1.929,
-            "diesel": 2.034
+            "e10": 1.796,
+            "e5": 1.842,
+            "premium": 1.926,
+            "diesel": 2.022
           },
           "fx": {
             "eurCzk": 24.48
