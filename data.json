@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:33:54+02:00",
+  "updatedAt": "2026-12-10T03:43:33+02:00",
   "fx": {
     "eurCzk": 24.45,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -46,7 +46,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-10T01:33:54+02:00"
+        "updatedAt": "2026-12-10T03:43:33+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -223,7 +223,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-10T01:33:54+02:00"
+        "updatedAt": "2026-12-10T03:43:33+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -355,7 +355,7 @@
             "diesel": 42.2
           }
         ],
-        "updatedAt": "2026-12-10T01:33:54+02:00"
+        "updatedAt": "2026-12-10T03:43:33+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -530,7 +530,7 @@
             "diesel": 41.9
           }
         ],
-        "updatedAt": "2026-12-10T01:33:54+02:00"
+        "updatedAt": "2026-12-10T03:43:33+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -695,7 +695,7 @@
             "diesel": 40.29
           }
         ],
-        "updatedAt": "2026-12-10T01:33:54+02:00"
+        "updatedAt": "2026-12-10T03:43:33+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
