@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:42:30+02:00",
+  "updatedAt": "2026-12-12T06:29:49+02:00",
   "fx": {
     "eurCzk": 24.5,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -41,7 +41,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-12T03:42:30+02:00"
+        "updatedAt": "2026-12-12T06:29:49+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -66,6 +66,16 @@
             "e10": 2.349,
             "e5": 2.409,
             "diesel": 2.569
+          },
+          {
+            "name": "TotalEnergies",
+            "town": "Treuen",
+            "lat": 50.54418,
+            "lng": 12.29917,
+            "plz": "8233",
+            "e10": 1.719,
+            "e5": 1.769,
+            "diesel": 2.009
           }
         ],
         "plzStations": [
@@ -122,6 +132,16 @@
             "town": "Zwickau",
             "lat": 50.70551,
             "lng": 12.49897,
+            "plz": "8056",
+            "e10": 1.759,
+            "e5": 1.819,
+            "diesel": 2.059
+          },
+          {
+            "name": "HEM",
+            "town": "Zwickau",
+            "lat": 50.70797,
+            "lng": 12.50066,
             "plz": "8056",
             "e10": 1.759,
             "e5": 1.819,
@@ -218,7 +238,7 @@
             "diesel": 45.3
           }
         ],
-        "updatedAt": "2026-12-12T03:42:30+02:00"
+        "updatedAt": "2026-12-12T06:29:49+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -350,7 +370,7 @@
             "diesel": 41.5
           }
         ],
-        "updatedAt": "2026-12-12T03:42:30+02:00"
+        "updatedAt": "2026-12-12T06:29:49+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -433,7 +453,7 @@
             "plz": "9456",
             "e10": 1.769,
             "e5": 1.829,
-            "diesel": 2.079
+            "diesel": 2.069
           },
           {
             "name": "TotalEnergies",
@@ -525,12 +545,32 @@
             "diesel": 41.9
           }
         ],
-        "updatedAt": "2026-12-12T03:42:30+02:00"
+        "updatedAt": "2026-12-12T06:29:49+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
         "provisional": false,
         "stations": [
+          {
+            "name": "ESSO",
+            "town": "BERGGIESSHUEBEL",
+            "lat": 50.88475,
+            "lng": 13.95509,
+            "plz": "1819",
+            "e10": 1.839,
+            "e5": 1.869,
+            "diesel": 2.059
+          },
+          {
+            "name": "ARAL",
+            "town": "Pirna",
+            "lat": 50.9578,
+            "lng": 13.94946,
+            "plz": "1796",
+            "e10": 1.739,
+            "e5": 1.799,
+            "diesel": 1.999
+          },
           {
             "name": "SB",
             "town": "Pirna",
@@ -551,6 +591,16 @@
             "diesel": 2.029
           },
           {
+            "name": "ARAL",
+            "town": "Rathmannsdorf",
+            "lat": 50.92352,
+            "lng": 14.13471,
+            "plz": "1814",
+            "e10": 1.749,
+            "e5": 1.809,
+            "diesel": 1.999
+          },
+          {
             "name": "Hoyer",
             "town": "Dippoldiswalde OT Reiholdshain",
             "lat": 50.89759,
@@ -566,8 +616,8 @@
             "lat": 51.00663,
             "lng": 13.81941,
             "plz": "1257",
-            "e10": 1.759,
-            "e5": 1.819,
+            "e10": 1.749,
+            "e5": 1.809,
             "diesel": 1.999
           },
           {
@@ -599,36 +649,6 @@
             "e10": 1.729,
             "e5": 1.789,
             "diesel": 1.989
-          },
-          {
-            "name": "TotalEnergies",
-            "town": "Dresden",
-            "lat": 51.0294,
-            "lng": 13.79069,
-            "plz": "1277",
-            "e10": 1.739,
-            "e5": 1.799,
-            "diesel": 1.999
-          },
-          {
-            "name": "Greenline",
-            "town": "Dürröhrsdorf-Dittersbach",
-            "lat": 51.0651,
-            "lng": 13.9842,
-            "plz": "1833",
-            "e10": 1.708,
-            "e5": 1.758,
-            "diesel": 1.958
-          },
-          {
-            "name": "ARAL",
-            "town": "Dresden",
-            "lat": 51.01983,
-            "lng": 13.73,
-            "plz": "1217",
-            "e10": 1.749,
-            "e5": 1.809,
-            "diesel": 1.999
           }
         ]
       }
@@ -700,7 +720,7 @@
             "diesel": 39.7
           }
         ],
-        "updatedAt": "2026-12-12T03:42:30+02:00"
+        "updatedAt": "2026-12-12T06:29:49+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -717,6 +737,16 @@
             "diesel": 2.059
           },
           {
+            "name": "Q1",
+            "town": "Zittau",
+            "lat": 50.9017,
+            "lng": 14.8177,
+            "plz": "2763",
+            "e10": 1.799,
+            "e5": 1.829,
+            "diesel": 2.049
+          },
+          {
             "name": "Esso",
             "town": "Zittau-Hirschfelde",
             "lat": 50.9374,
@@ -727,6 +757,16 @@
             "diesel": 2.049
           },
           {
+            "name": "Sprint",
+            "town": "Oderwitz",
+            "lat": 50.96708,
+            "lng": 14.71069,
+            "plz": "2791",
+            "e10": 1.749,
+            "e5": 1.809,
+            "diesel": 1.979
+          },
+          {
             "name": "GULF",
             "town": "Schönau - Berzdorf a. d. Eigen OT Kiesdorf",
             "lat": 51.0389,
@@ -735,6 +775,16 @@
             "e10": 1.819,
             "e5": 1.839,
             "diesel": 1.979
+          },
+          {
+            "name": "ARAL",
+            "town": "Ebersbach",
+            "lat": 50.99797,
+            "lng": 14.61652,
+            "plz": "2730",
+            "e10": 1.759,
+            "e5": 1.819,
+            "diesel": 1.999
           },
           {
             "name": "TotalEnergies",
@@ -751,6 +801,16 @@
           {
             "name": "ARAL",
             "town": "Bautzen",
+            "lat": 51.17923,
+            "lng": 14.4084,
+            "plz": "2625",
+            "e10": 1.759,
+            "e5": 1.819,
+            "diesel": 1.999
+          },
+          {
+            "name": "ARAL",
+            "town": "Bautzen",
             "lat": 51.19018,
             "lng": 14.45167,
             "plz": "2625",
@@ -764,6 +824,16 @@
             "lat": 51.18824,
             "lng": 14.45634,
             "plz": "2625",
+            "e10": 1.739,
+            "e5": 1.799,
+            "diesel": 1.979
+          },
+          {
+            "name": "SB",
+            "town": "Bautzen",
+            "lat": 51.17319,
+            "lng": 14.47116,
+            "plz": "2627",
             "e10": 1.739,
             "e5": 1.799,
             "diesel": 1.979
@@ -1856,10 +1926,10 @@
             "diesel": 42.475
           },
           "de": {
-            "e10": 2.059,
-            "e5": 2.119,
-            "premium": 2.189,
-            "diesel": 2.314
+            "e10": 1.946,
+            "e5": 2.002,
+            "premium": 2.076,
+            "diesel": 2.212
           },
           "fx": {
             "eurCzk": 24.5
@@ -4007,7 +4077,7 @@
             "e10": 1.767,
             "e5": 1.824,
             "premium": 1.897,
-            "diesel": 2.064
+            "diesel": 2.063
           },
           "fx": {
             "eurCzk": 24.5
@@ -5078,10 +5148,10 @@
             "diesel": 40.5
           },
           "de": {
-            "e10": 1.742,
-            "e5": 1.804,
-            "premium": 1.872,
-            "diesel": 1.998
+            "e10": 1.756,
+            "e5": 1.814,
+            "premium": 1.886,
+            "diesel": 2.008
           },
           "fx": {
             "eurCzk": 24.5
@@ -6152,10 +6222,10 @@
             "diesel": 40.788
           },
           "de": {
-            "e10": 1.774,
-            "e5": 1.824,
-            "premium": 1.904,
-            "diesel": 2.017
+            "e10": 1.772,
+            "e5": 1.822,
+            "premium": 1.902,
+            "diesel": 2.013
           },
           "fx": {
             "eurCzk": 24.5
