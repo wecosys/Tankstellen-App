@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:15:22+02:00",
+  "updatedAt": "2026-12-16T05:49:12+02:00",
   "fx": {
     "eurCzk": 24.49,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -523,6 +523,16 @@
         "provisional": false,
         "stations": [
           {
+            "name": "ARAL",
+            "town": "Pirna",
+            "lat": 50.9578,
+            "lng": 13.94946,
+            "plz": "1796",
+            "e10": 1.839,
+            "e5": 1.899,
+            "diesel": 2.029
+          },
+          {
             "name": "SB",
             "town": "Pirna",
             "lat": 50.9578,
@@ -540,6 +550,26 @@
             "plz": "1768",
             "e5": 1.869,
             "diesel": 2.009
+          },
+          {
+            "name": "JET",
+            "town": "PIRNA",
+            "lat": 50.98133,
+            "lng": 13.92638,
+            "plz": "1796",
+            "e10": 1.829,
+            "e5": 1.889,
+            "diesel": 2.019
+          },
+          {
+            "name": "ARAL",
+            "town": "Rathmannsdorf",
+            "lat": 50.92352,
+            "lng": 14.13471,
+            "plz": "1814",
+            "e10": 1.819,
+            "e5": 1.879,
+            "diesel": 2.019
           },
           {
             "name": "Hoyer",
@@ -562,6 +592,16 @@
             "diesel": 2.049
           },
           {
+            "name": "ESSO",
+            "town": "DRESDEN",
+            "lat": 51.00541,
+            "lng": 13.80667,
+            "plz": "1239",
+            "e10": 1.879,
+            "e5": 1.939,
+            "diesel": 2.069
+          },
+          {
             "name": "ARAL",
             "town": "Dippoldiswalde",
             "lat": 50.88688,
@@ -580,36 +620,6 @@
             "e10": 1.789,
             "e5": 1.849,
             "diesel": 1.989
-          },
-          {
-            "name": "STAR",
-            "town": "Dresden",
-            "lat": 51.00494,
-            "lng": 13.78846,
-            "plz": "1239",
-            "e10": 1.789,
-            "e5": 1.849,
-            "diesel": 1.989
-          },
-          {
-            "name": "Greenline",
-            "town": "Dürröhrsdorf-Dittersbach",
-            "lat": 51.0651,
-            "lng": 13.9842,
-            "plz": "1833",
-            "e10": 1.758,
-            "e5": 1.788,
-            "diesel": 1.988
-          },
-          {
-            "name": "ARAL",
-            "town": "Dresden",
-            "lat": 51.01983,
-            "lng": 13.73,
-            "plz": "1217",
-            "e10": 1.859,
-            "e5": 1.919,
-            "diesel": 2.039
           }
         ]
       }
@@ -707,6 +717,16 @@
             "e10": 1.749,
             "e5": 1.809,
             "diesel": 1.989
+          },
+          {
+            "name": "Sprint",
+            "town": "Oderwitz",
+            "lat": 50.96708,
+            "lng": 14.71069,
+            "plz": "2791",
+            "e10": 1.739,
+            "e5": 1.799,
+            "diesel": 1.979
           },
           {
             "name": "GULF",
