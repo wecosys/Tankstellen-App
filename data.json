@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T17:14:54+02:00",
+  "updatedAt": "2026-12-17T19:19:47+02:00",
   "fx": {
-    "eurCzk": 24.52,
+    "eurCzk": 24.5,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
   },
   "regions": {
@@ -34,7 +34,7 @@
             "diesel": 38.9
           }
         ],
-        "updatedAt": "2026-12-17T17:14:54+02:00"
+        "updatedAt": "2026-12-17T19:19:47+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -109,23 +109,13 @@
             "diesel": 2.019
           },
           {
-            "name": "Freie Tankstelle",
-            "town": "Schönheide",
-            "lat": 50.50367,
-            "lng": 12.50377,
-            "plz": "8304",
-            "e10": 1.879,
-            "e5": 1.899,
-            "diesel": 2.099
-          },
-          {
             "name": "bft",
             "town": "Auerbach",
             "lat": 50.5065,
             "lng": 12.3802,
             "plz": "8209",
-            "e10": 1.779,
-            "e5": 1.839,
+            "e10": 1.749,
+            "e5": 1.809,
             "diesel": 2.009
           },
           {
@@ -137,6 +127,16 @@
             "e10": 1.809,
             "e5": 1.869,
             "diesel": 2.029
+          },
+          {
+            "name": "Supermarkt",
+            "town": "Rodewisch",
+            "lat": 50.5185,
+            "lng": 12.38768,
+            "plz": "8228",
+            "e10": 1.749,
+            "e5": 1.809,
+            "diesel": 1.999
           }
         ],
         "plzStations": [
@@ -309,7 +309,7 @@
             "diesel": 45.8
           }
         ],
-        "updatedAt": "2026-12-17T17:14:54+02:00"
+        "updatedAt": "2026-12-17T19:19:47+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -381,9 +381,9 @@
             "lat": 50.248,
             "lng": 12.0285,
             "plz": "95111",
-            "e10": 1.899,
-            "e5": 1.959,
-            "diesel": 2.079
+            "e10": 1.839,
+            "e5": 1.899,
+            "diesel": 2.019
           },
           {
             "name": "Shell",
@@ -391,9 +391,9 @@
             "lat": 50.07379,
             "lng": 12.0991,
             "plz": "95707",
-            "e10": 1.849,
-            "e5": 1.909,
-            "diesel": 2.179
+            "e10": 1.839,
+            "e5": 1.899,
+            "diesel": 2.169
           },
           {
             "name": "Freie Tankstelle Brunner",
@@ -410,9 +410,9 @@
             "lat": 50.0554,
             "lng": 12.1821,
             "plz": "95659",
-            "e10": 1.849,
-            "e5": 1.909,
-            "diesel": 2.179
+            "e10": 1.839,
+            "e5": 1.899,
+            "diesel": 2.169
           }
         ]
       }
@@ -441,7 +441,7 @@
             "diesel": 40.6
           }
         ],
-        "updatedAt": "2026-12-17T17:14:54+02:00"
+        "updatedAt": "2026-12-17T19:19:47+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -564,7 +564,7 @@
           {
             "name": "MOL",
             "town": "Varvažov, dálnice D8, směr Nemecko",
-            "e10": 39.1,
+            "e10": 38.79,
             "diesel": 40.2
           },
           {
@@ -607,7 +607,7 @@
             "name": "Shell",
             "town": "Ústí nad Labem, Sociální péče",
             "e10": 37.9,
-            "diesel": 39.9
+            "diesel": 39.29
           },
           {
             "name": "G.A.S. Petroleum",
@@ -616,7 +616,7 @@
             "diesel": 41.9
           }
         ],
-        "updatedAt": "2026-12-17T17:14:54+02:00"
+        "updatedAt": "2026-12-17T19:19:47+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -788,11 +788,11 @@
           {
             "name": "MOL",
             "town": "Jablonné v Podještědí, U Koupaliště 30",
-            "e10": 36.9,
+            "e10": 36.5,
             "diesel": 38.5
           }
         ],
-        "updatedAt": "2026-12-17T17:14:54+02:00"
+        "updatedAt": "2026-12-17T19:19:47+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -806,7 +806,7 @@
             "plz": "2763",
             "e10": 1.809,
             "e5": 1.869,
-            "diesel": 2.039
+            "diesel": 2.029
           },
           {
             "name": "Q1",
@@ -816,7 +816,7 @@
             "plz": "2763",
             "e10": 1.799,
             "e5": 1.849,
-            "diesel": 2.029
+            "diesel": 2.009
           },
           {
             "name": "Esso",
@@ -826,7 +826,7 @@
             "plz": "2788",
             "e10": 1.799,
             "e5": 1.859,
-            "diesel": 2.029
+            "diesel": 2.019
           },
           {
             "name": "Sprint",
@@ -956,9 +956,9 @@
             "lat": 51.18824,
             "lng": 14.45634,
             "plz": "2625",
-            "e10": 1.789,
-            "e5": 1.829,
-            "diesel": 1.989
+            "e10": 1.779,
+            "e5": 1.819,
+            "diesel": 1.969
           },
           {
             "name": "SB",
@@ -2058,13 +2058,13 @@
             "diesel": 38.433
           },
           "de": {
-            "e10": 1.795,
-            "e5": 1.855,
-            "premium": 1.925,
-            "diesel": 2.019
+            "e10": 1.775,
+            "e5": 1.843,
+            "premium": 1.905,
+            "diesel": 2.009
           },
           "fx": {
-            "eurCzk": 24.52
+            "eurCzk": 24.5
           }
         }
       ]
@@ -3132,13 +3132,13 @@
             "diesel": 40.05
           },
           "de": {
-            "e10": 1.79,
-            "e5": 1.845,
-            "premium": 1.92,
-            "diesel": 2.045
+            "e10": 1.781,
+            "e5": 1.836,
+            "premium": 1.911,
+            "diesel": 2.037
           },
           "fx": {
-            "eurCzk": 24.52
+            "eurCzk": 24.5
           }
         }
       ]
@@ -4212,7 +4212,7 @@
             "diesel": 2.01
           },
           "fx": {
-            "eurCzk": 24.52
+            "eurCzk": 24.5
           }
         }
       ]
@@ -5274,10 +5274,10 @@
         {
           "date": "2026-12-17",
           "cz": {
-            "e10": 37.243,
-            "e5": 37.243,
-            "premium": 39.554,
-            "diesel": 39.481
+            "e10": 37.209,
+            "e5": 37.209,
+            "premium": 39.52,
+            "diesel": 39.42
           },
           "de": {
             "e10": 1.756,
@@ -5286,7 +5286,7 @@
             "diesel": 1.99
           },
           "fx": {
-            "eurCzk": 24.52
+            "eurCzk": 24.5
           }
         }
       ]
@@ -6348,19 +6348,19 @@
         {
           "date": "2026-12-17",
           "cz": {
-            "e10": 37.171,
-            "e5": 37.171,
-            "premium": 40.091,
+            "e10": 37.131,
+            "e5": 37.131,
+            "premium": 40.051,
             "diesel": 39.7
           },
           "de": {
             "e10": 1.778,
             "e5": 1.832,
             "premium": 1.908,
-            "diesel": 2.008
+            "diesel": 2.003
           },
           "fx": {
-            "eurCzk": 24.52
+            "eurCzk": 24.5
           }
         }
       ]
