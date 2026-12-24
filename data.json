@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:55:25+02:00",
+  "updatedAt": "2026-12-24T20:00:35+02:00",
   "fx": {
     "eurCzk": 24.49,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -34,7 +34,7 @@
             "diesel": 38.9
           }
         ],
-        "updatedAt": "2026-12-24T19:55:25+02:00"
+        "updatedAt": "2026-12-24T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -66,7 +66,7 @@
             "lat": 50.3095,
             "lng": 12.304,
             "plz": "8258",
-            "e5": 1.899,
+            "e5": 1.889,
             "diesel": 2.029
           },
           {
@@ -309,7 +309,7 @@
             "diesel": 45.8
           }
         ],
-        "updatedAt": "2026-12-24T19:55:25+02:00"
+        "updatedAt": "2026-12-24T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -441,7 +441,7 @@
             "diesel": 40.45
           }
         ],
-        "updatedAt": "2026-12-24T19:55:25+02:00"
+        "updatedAt": "2026-12-24T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -497,16 +497,6 @@
             "diesel": 2.049
           },
           {
-            "name": "Schmidt Mineralöl -Vertrieb GmbH Scheibenberg",
-            "town": "Scheibenberg",
-            "lat": 50.54394,
-            "lng": 12.91823,
-            "plz": "9481",
-            "e10": 1.949,
-            "e5": 2.009,
-            "diesel": 2.159
-          },
-          {
             "name": "Shell",
             "town": "Schwarzenberg",
             "lat": 50.54801,
@@ -545,6 +535,16 @@
             "e10": 1.779,
             "e5": 1.829,
             "diesel": 2.029
+          },
+          {
+            "name": "ARAL",
+            "town": "Eibenstock",
+            "lat": 50.5013,
+            "lng": 12.6031,
+            "plz": "8309",
+            "e10": 1.789,
+            "e5": 1.849,
+            "diesel": 2.049
           }
         ]
       }
@@ -615,7 +615,7 @@
             "e10": 35.9
           }
         ],
-        "updatedAt": "2026-12-24T19:55:25+02:00"
+        "updatedAt": "2026-12-24T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -791,7 +791,7 @@
             "diesel": 39.9
           }
         ],
-        "updatedAt": "2026-12-24T19:55:25+02:00"
+        "updatedAt": "2026-12-24T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -823,8 +823,8 @@
             "lat": 50.96708,
             "lng": 14.71069,
             "plz": "2791",
-            "e10": 1.759,
-            "e5": 1.819,
+            "e10": 1.749,
+            "e5": 1.809,
             "diesel": 2.029
           },
           {
@@ -2058,7 +2058,7 @@
           },
           "de": {
             "e10": 1.77,
-            "e5": 1.838,
+            "e5": 1.837,
             "premium": 1.9,
             "diesel": 2.021
           },
@@ -4225,10 +4225,10 @@
             "diesel": 39.677
           },
           "de": {
-            "e10": 1.806,
-            "e5": 1.874,
-            "premium": 1.936,
-            "diesel": 2.065
+            "e10": 1.788,
+            "e5": 1.858,
+            "premium": 1.918,
+            "diesel": 2.054
           },
           "fx": {
             "eurCzk": 24.49
@@ -6393,9 +6393,9 @@
             "diesel": 38.969
           },
           "de": {
-            "e10": 1.766,
-            "e5": 1.82,
-            "premium": 1.897,
+            "e10": 1.765,
+            "e5": 1.819,
+            "premium": 1.895,
             "diesel": 2.03
           },
           "fx": {
