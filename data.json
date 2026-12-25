@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:55:43+02:00",
+  "updatedAt": "2026-12-25T20:00:35+02:00",
   "fx": {
     "eurCzk": 24.49,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -34,7 +34,7 @@
             "diesel": 38.9
           }
         ],
-        "updatedAt": "2026-12-25T19:55:43+02:00"
+        "updatedAt": "2026-12-25T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -67,7 +67,7 @@
             "lng": 12.304,
             "plz": "8258",
             "e5": 1.899,
-            "diesel": 2.059
+            "diesel": 2.049
           },
           {
             "name": "AGIP ENI",
@@ -191,16 +191,6 @@
             "diesel": 2.039
           },
           {
-            "name": "TotalEnergies",
-            "town": "Zwickau",
-            "lat": 50.7084,
-            "lng": 12.46476,
-            "plz": "8056",
-            "e10": 1.839,
-            "e5": 1.899,
-            "diesel": 2.049
-          },
-          {
             "name": "ARAL",
             "town": "Zwickau",
             "lat": 50.72063,
@@ -237,6 +227,16 @@
             "lng": 12.48044,
             "plz": "8056",
             "diesel": 2.039
+          },
+          {
+            "name": "Shell",
+            "town": "Zwickau",
+            "lat": 50.75029,
+            "lng": 12.4837,
+            "plz": "8058",
+            "e10": 1.839,
+            "e5": 1.899,
+            "diesel": 2.049
           }
         ]
       }
@@ -307,7 +307,7 @@
             "diesel": 45.8
           }
         ],
-        "updatedAt": "2026-12-25T19:55:43+02:00"
+        "updatedAt": "2026-12-25T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -439,7 +439,7 @@
             "diesel": 40.45
           }
         ],
-        "updatedAt": "2026-12-25T19:55:43+02:00"
+        "updatedAt": "2026-12-25T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -613,7 +613,7 @@
             "e10": 35.9
           }
         ],
-        "updatedAt": "2026-12-25T19:55:43+02:00"
+        "updatedAt": "2026-12-25T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -628,16 +628,6 @@
             "e10": 1.879,
             "e5": 1.939,
             "diesel": 2.099
-          },
-          {
-            "name": "ARAL",
-            "town": "Pirna",
-            "lat": 50.95316,
-            "lng": 13.93844,
-            "plz": "1796",
-            "e10": 1.849,
-            "e5": 1.909,
-            "diesel": 2.069
           },
           {
             "name": "ARAL",
@@ -675,9 +665,9 @@
             "lat": 50.95735,
             "lng": 13.9165,
             "plz": "1796",
-            "e10": 1.839,
-            "e5": 1.899,
-            "diesel": 2.059
+            "e10": 1.829,
+            "e5": 1.889,
+            "diesel": 2.049
           },
           {
             "name": "BFT",
@@ -717,6 +707,16 @@
             "e10": 1.839,
             "e5": 1.899,
             "diesel": 2.049
+          },
+          {
+            "name": "MINOL",
+            "town": "Heidenau",
+            "lat": 50.9869,
+            "lng": 13.85819,
+            "plz": "1809",
+            "e10": 1.839,
+            "e5": 1.899,
+            "diesel": 2.059
           }
         ]
       }
@@ -789,7 +789,7 @@
             "diesel": 39.9
           }
         ],
-        "updatedAt": "2026-12-25T19:55:43+02:00"
+        "updatedAt": "2026-12-25T20:00:35+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -905,7 +905,7 @@
             "plz": "2625",
             "e10": 1.819,
             "e5": 1.879,
-            "diesel": 2.069
+            "diesel": 2.059
           },
           {
             "name": "ESSO",
@@ -953,9 +953,9 @@
             "lat": 51.18824,
             "lng": 14.45634,
             "plz": "2625",
-            "e10": 1.849,
-            "e5": 1.889,
-            "diesel": 2.069
+            "e10": 1.829,
+            "e5": 1.869,
+            "diesel": 2.059
           },
           {
             "name": "SB",
@@ -2068,7 +2068,7 @@
             "e10": 1.789,
             "e5": 1.855,
             "premium": 1.919,
-            "diesel": 2.046
+            "diesel": 2.045
           },
           "fx": {
             "eurCzk": 24.49
@@ -5317,10 +5317,10 @@
             "diesel": 39.311
           },
           "de": {
-            "e10": 1.845,
-            "e5": 1.904,
-            "premium": 1.975,
-            "diesel": 2.063
+            "e10": 1.842,
+            "e5": 1.902,
+            "premium": 1.972,
+            "diesel": 2.061
           },
           "fx": {
             "eurCzk": 24.49
