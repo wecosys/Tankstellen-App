@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:57:33+02:00",
+  "updatedAt": "2026-12-27T08:00:32+02:00",
   "fx": {
     "eurCzk": 24.49,
     "source": "frankfurter.dev (EZB-Referenzkurs)"
@@ -34,12 +34,71 @@
             "diesel": 38.9
           }
         ],
-        "updatedAt": "2026-12-26T22:57:33+02:00"
+        "updatedAt": "2026-12-27T08:00:32+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
         "provisional": false,
         "stations": [
+          {
+            "name": "STAR",
+            "town": "Klingenthal",
+            "lat": 50.36543,
+            "lng": 12.46842,
+            "plz": "8248",
+            "e10": 1.749,
+            "e5": 1.809,
+            "diesel": 2.029
+          },
+          {
+            "name": "GULF",
+            "town": "Markneukirchen",
+            "lat": 50.3095,
+            "lng": 12.304,
+            "plz": "8258",
+            "e5": 1.859,
+            "diesel": 2.029
+          },
+          {
+            "name": "AGIP ENI",
+            "town": "Adorf",
+            "lat": 50.3265,
+            "lng": 12.25652,
+            "plz": "8626",
+            "e10": 1.809,
+            "e5": 1.869,
+            "diesel": 2.039
+          },
+          {
+            "name": "ARAL",
+            "town": "Falkenstein",
+            "lat": 50.47417,
+            "lng": 12.35437,
+            "plz": "8223",
+            "e10": 1.789,
+            "e5": 1.849,
+            "diesel": 2.049
+          },
+          {
+            "name": "AGIP ENI",
+            "town": "Auerbach",
+            "lat": 50.49523,
+            "lng": 12.39654,
+            "plz": "8209",
+            "e10": 1.779,
+            "e5": 1.839,
+            "diesel": 2.039
+          },
+          {
+            "name": "bft",
+            "town": "Auerbach",
+            "lat": 50.5065,
+            "lng": 12.3802,
+            "plz": "8209",
+            "e10": 1.749,
+            "e5": 1.809,
+            "diesel": 2.029
+          },
           {
             "name": "ARAL",
             "town": "Eibenstock",
@@ -51,23 +110,33 @@
             "diesel": 2.049
           },
           {
-            "name": "ARAL",
-            "town": "Plauen",
-            "lat": 50.46731,
-            "lng": 12.18522,
-            "plz": "8527",
-            "e10": 2.349,
-            "e5": 2.409,
-            "diesel": 2.569
+            "name": "bft",
+            "town": "Rodewisch",
+            "lat": 50.5323,
+            "lng": 12.4315,
+            "plz": "8228",
+            "e10": 1.799,
+            "e5": 1.849,
+            "diesel": 2.049
           },
           {
-            "name": "TotalEnergies",
-            "town": "Treuen",
-            "lat": 50.54418,
-            "lng": 12.29917,
-            "plz": "8233",
-            "e10": 1.759,
-            "e5": 1.809,
+            "name": "STAR",
+            "town": "Johanngeorgenstadt",
+            "lat": 50.44429,
+            "lng": 12.7278,
+            "plz": "8349",
+            "e10": 1.789,
+            "e5": 1.849,
+            "diesel": 2.039
+          },
+          {
+            "name": "Esso",
+            "town": "Oelsnitz/Vogtland",
+            "lat": 50.419,
+            "lng": 12.1779,
+            "plz": "8606",
+            "e10": 1.799,
+            "e5": 1.859,
             "diesel": 2.039
           }
         ],
@@ -103,6 +172,16 @@
             "diesel": 2.039
           },
           {
+            "name": "SB",
+            "town": "Werdau",
+            "lat": 50.7554,
+            "lng": 12.3716,
+            "plz": "8412",
+            "e10": 1.809,
+            "e5": 1.869,
+            "diesel": 2.059
+          },
+          {
             "name": "HEM",
             "town": "Zwickau",
             "lat": 50.70928,
@@ -111,6 +190,16 @@
             "e10": 1.809,
             "e5": 1.869,
             "diesel": 2.039
+          },
+          {
+            "name": "TotalEnergies",
+            "town": "Zwickau",
+            "lat": 50.7084,
+            "lng": 12.46476,
+            "plz": "8056",
+            "e10": 1.839,
+            "e5": 1.899,
+            "diesel": 2.049
           },
           {
             "name": "ARAL",
@@ -149,26 +238,6 @@
             "lng": 12.48044,
             "plz": "8056",
             "diesel": 2.039
-          },
-          {
-            "name": "ARAL",
-            "town": "Zwickau",
-            "lat": 50.74269,
-            "lng": 12.48817,
-            "plz": "8058",
-            "e10": 1.829,
-            "e5": 1.889,
-            "diesel": 2.049
-          },
-          {
-            "name": "Tankcenter",
-            "town": "Crimmitschau",
-            "lat": 50.80817,
-            "lng": 12.38853,
-            "plz": "8451",
-            "e10": 1.809,
-            "e5": 1.869,
-            "diesel": 2.059
           }
         ]
       }
@@ -234,12 +303,13 @@
             "diesel": 38.9
           },
           {
-            "name": "Armex Oil",
-            "town": "Pomezí nad Ohří, Pomezí nad Ohří 56",
-            "diesel": 45.8
+            "name": "MOL",
+            "town": "Pomezí nad Ohří, silnice E48, směr Německo",
+            "e10": 38.5,
+            "diesel": 40.29
           }
         ],
-        "updatedAt": "2026-12-26T22:57:33+02:00"
+        "updatedAt": "2026-12-27T08:00:32+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -335,14 +405,14 @@
             "diesel": 2.099
           },
           {
-            "name": "bft - Walther",
-            "town": "Arzberg",
-            "lat": 50.0554,
-            "lng": 12.1821,
-            "plz": "95659",
-            "e10": 1.829,
+            "name": "K u. W Tankstelle GbR",
+            "town": "Oberkotzau",
+            "lat": 50.25924,
+            "lng": 11.93339,
+            "plz": "95145",
+            "e10": 1.849,
             "e5": 1.889,
-            "diesel": 2.119
+            "diesel": 2.089
           }
         ]
       }
@@ -371,7 +441,7 @@
             "diesel": 40.45
           }
         ],
-        "updatedAt": "2026-12-26T22:57:33+02:00"
+        "updatedAt": "2026-12-27T08:00:32+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -388,6 +458,16 @@
             "diesel": 2.049
           },
           {
+            "name": "STAR",
+            "town": "Johanngeorgenstadt",
+            "lat": 50.44429,
+            "lng": 12.7278,
+            "plz": "8349",
+            "e10": 1.789,
+            "e5": 1.849,
+            "diesel": 2.039
+          },
+          {
             "name": "Schmidt Mineralöl-Vertrieb GmbH Oberwiesental",
             "town": "Oberwiesenthal",
             "lat": 50.41988,
@@ -395,6 +475,26 @@
             "plz": "9484",
             "e5": 1.899,
             "diesel": 2.059
+          },
+          {
+            "name": "Q1",
+            "town": "Crottendorf",
+            "lat": 50.5031,
+            "lng": 12.9323,
+            "plz": "9474",
+            "e10": 1.809,
+            "e5": 1.869,
+            "diesel": 2.049
+          },
+          {
+            "name": "freie Tankstelle",
+            "town": "Schwarzenberg",
+            "lat": 50.52409,
+            "lng": 12.79004,
+            "plz": "8340",
+            "e10": 1.829,
+            "e5": 1.849,
+            "diesel": 2.049
           },
           {
             "name": "ARAL",
@@ -412,7 +512,7 @@
             "lat": 50.5178,
             "lng": 12.9936,
             "plz": "9465",
-            "e10": 1.809,
+            "e10": 1.799,
             "e5": 1.859,
             "diesel": 2.049
           },
@@ -427,53 +527,23 @@
             "diesel": 2.029
           },
           {
-            "name": "Calpam Express 24/7 Tanken",
-            "town": "Lauter-Bernsbach",
-            "lat": 50.56273,
-            "lng": 12.73351,
-            "plz": "8315",
-            "e10": 1.779,
-            "e5": 1.829,
-            "diesel": 2.019
+            "name": "Q1",
+            "town": "Schwarzenberg",
+            "lat": 50.556,
+            "lng": 12.7557,
+            "plz": "8340",
+            "e10": 1.794,
+            "e5": 1.854,
+            "diesel": 2.044
           },
           {
-            "name": "ARAL",
-            "town": "Eibenstock",
-            "lat": 50.5013,
-            "lng": 12.6031,
-            "plz": "8309",
-            "e10": 1.799,
-            "e5": 1.859,
-            "diesel": 2.049
-          },
-          {
-            "name": "ESSO",
-            "town": "ANNABERG-BUCHHOLZ",
-            "lat": 50.56665,
-            "lng": 12.99822,
-            "plz": "9456",
-            "e10": 1.839,
-            "e5": 1.899,
-            "diesel": 2.059
-          },
-          {
-            "name": "ORLEN",
-            "town": "Aue",
-            "lat": 50.57976,
-            "lng": 12.71343,
-            "plz": "8280",
-            "e10": 1.789,
-            "e5": 1.849,
-            "diesel": 2.029
-          },
-          {
-            "name": "TotalEnergies",
-            "town": "Aue",
-            "lat": 50.59654,
-            "lng": 12.7072,
-            "plz": "8280",
-            "e10": 1.799,
-            "e5": 1.859,
+            "name": "Q1",
+            "town": "Schlettau",
+            "lat": 50.5586,
+            "lng": 12.9603,
+            "plz": "9487",
+            "e10": 1.809,
+            "e5": 1.869,
             "diesel": 2.039
           }
         ]
@@ -545,7 +615,7 @@
             "e10": 35.9
           }
         ],
-        "updatedAt": "2026-12-26T22:57:33+02:00"
+        "updatedAt": "2026-12-27T08:00:32+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -557,9 +627,19 @@
             "lat": 50.88475,
             "lng": 13.95509,
             "plz": "1819",
-            "e10": 1.839,
-            "e5": 1.899,
+            "e10": 1.829,
+            "e5": 1.859,
             "diesel": 2.049
+          },
+          {
+            "name": "ARAL",
+            "town": "Pirna",
+            "lat": 50.95316,
+            "lng": 13.93844,
+            "plz": "1796",
+            "e10": 1.799,
+            "e5": 1.859,
+            "diesel": 2.039
           },
           {
             "name": "ARAL",
@@ -567,8 +647,8 @@
             "lat": 50.9578,
             "lng": 13.94946,
             "plz": "1796",
-            "e10": 1.819,
-            "e5": 1.879,
+            "e10": 1.799,
+            "e5": 1.859,
             "diesel": 2.039
           },
           {
@@ -577,8 +657,8 @@
             "lat": 50.95647,
             "lng": 13.91314,
             "plz": "1796",
-            "e10": 1.789,
-            "e5": 1.849,
+            "e10": 1.769,
+            "e5": 1.829,
             "diesel": 1.999
           },
           {
@@ -592,12 +672,22 @@
             "diesel": 1.999
           },
           {
+            "name": "Sprint",
+            "town": "Pirna",
+            "lat": 50.95735,
+            "lng": 13.9165,
+            "plz": "1796",
+            "e10": 1.769,
+            "e5": 1.829,
+            "diesel": 1.999
+          },
+          {
             "name": "BFT",
             "town": "Glashütte",
             "lat": 50.84288,
             "lng": 13.77245,
             "plz": "1768",
-            "e5": 1.849,
+            "e5": 1.829,
             "diesel": 2.049
           },
           {
@@ -616,39 +706,19 @@
             "lat": 50.97239,
             "lng": 13.86371,
             "plz": "1809",
-            "e10": 1.779,
-            "e5": 1.839,
+            "e10": 1.769,
+            "e5": 1.829,
             "diesel": 1.999
           },
           {
-            "name": "STAR",
-            "town": "Altenberg",
-            "lat": 50.76424,
-            "lng": 13.75747,
-            "plz": "1773",
-            "e10": 1.789,
-            "e5": 1.849,
-            "diesel": 1.999
-          },
-          {
-            "name": "Hoyer",
-            "town": "Dippoldiswalde OT Reiholdshain",
-            "lat": 50.89759,
-            "lng": 13.69611,
-            "plz": "1744",
-            "e10": 1.819,
-            "e5": 1.879,
+            "name": "ARAL",
+            "town": "Rathmannsdorf",
+            "lat": 50.92352,
+            "lng": 14.13471,
+            "plz": "1814",
+            "e10": 1.799,
+            "e5": 1.859,
             "diesel": 2.039
-          },
-          {
-            "name": "Sprint",
-            "town": "Dresden",
-            "lat": 51.00642,
-            "lng": 13.81989,
-            "plz": "1257",
-            "e10": 1.789,
-            "e5": 1.849,
-            "diesel": 1.999
           }
         ]
       }
@@ -721,7 +791,7 @@
             "diesel": 39.9
           }
         ],
-        "updatedAt": "2026-12-26T22:57:33+02:00"
+        "updatedAt": "2026-12-27T08:00:32+02:00"
       },
       "de": {
         "source": "Tankerkönig (Live-Stationsdaten)",
@@ -744,7 +814,7 @@
             "lng": 14.8177,
             "plz": "2763",
             "e10": 1.799,
-            "e5": 1.859,
+            "e5": 1.849,
             "diesel": 2.039
           },
           {
@@ -756,6 +826,16 @@
             "e10": 1.799,
             "e5": 1.859,
             "diesel": 2.039
+          },
+          {
+            "name": "Sprint",
+            "town": "Oderwitz",
+            "lat": 50.96708,
+            "lng": 14.71069,
+            "plz": "2791",
+            "e10": 1.779,
+            "e5": 1.839,
+            "diesel": 2.029
           },
           {
             "name": "GULF",
@@ -776,6 +856,26 @@
             "e10": 1.809,
             "e5": 1.869,
             "diesel": 2.049
+          },
+          {
+            "name": "Sprint",
+            "town": "Löbau",
+            "lat": 51.08424,
+            "lng": 14.6607,
+            "plz": "2708",
+            "e10": 1.739,
+            "e5": 1.799,
+            "diesel": 2.019
+          },
+          {
+            "name": "Sprint",
+            "town": "Neusalza-Spremberg",
+            "lat": 51.03664,
+            "lng": 14.54419,
+            "plz": "2742",
+            "e10": 1.759,
+            "e5": 1.819,
+            "diesel": 2.029
           },
           {
             "name": "TotalEnergies",
@@ -800,6 +900,26 @@
             "diesel": 2.049
           },
           {
+            "name": "T",
+            "town": "Bautzen",
+            "lat": 51.18043,
+            "lng": 14.43009,
+            "plz": "2625",
+            "e10": 1.799,
+            "e5": 1.859,
+            "diesel": 2.039
+          },
+          {
+            "name": "ESSO",
+            "town": "BAUTZEN",
+            "lat": 51.18002,
+            "lng": 14.40244,
+            "plz": "2625",
+            "e10": 1.809,
+            "e5": 1.869,
+            "diesel": 2.049
+          },
+          {
             "name": "JET",
             "town": "BAUTZEN",
             "lat": 51.17197,
@@ -814,6 +934,16 @@
             "town": "Bautzen",
             "lat": 51.19018,
             "lng": 14.45167,
+            "plz": "2625",
+            "e10": 1.809,
+            "e5": 1.869,
+            "diesel": 2.049
+          },
+          {
+            "name": "ARAL",
+            "town": "Bautzen",
+            "lat": 51.17863,
+            "lng": 14.45308,
             "plz": "2625",
             "e10": 1.809,
             "e5": 1.869,
@@ -866,24 +996,6 @@
   "history": {
     "vogtland": {
       "entries": [
-        {
-          "date": "2026-10-28",
-          "cz": {
-            "e10": 44.517,
-            "e5": 44.517,
-            "premium": 47.683,
-            "diesel": 47.54
-          },
-          "de": {
-            "e10": 2.299,
-            "e5": 2.359,
-            "premium": 2.429,
-            "diesel": 2.494
-          },
-          "fx": {
-            "eurCzk": 24.37
-          }
-        },
         {
           "date": "2026-10-29",
           "cz": {
@@ -1945,29 +2057,29 @@
           "fx": {
             "eurCzk": 24.49
           }
+        },
+        {
+          "date": "2026-12-27",
+          "cz": {
+            "e10": 37.2,
+            "e5": 37.2,
+            "premium": 39.6,
+            "diesel": 38.6
+          },
+          "de": {
+            "e10": 1.785,
+            "e5": 1.845,
+            "premium": 1.915,
+            "diesel": 2.039
+          },
+          "fx": {
+            "eurCzk": 24.49
+          }
         }
       ]
     },
     "oberfranken": {
       "entries": [
-        {
-          "date": "2026-10-28",
-          "cz": {
-            "e10": 43.907,
-            "e5": 43.907,
-            "premium": 46.597,
-            "diesel": 47.944
-          },
-          "de": {
-            "e10": 1.981,
-            "e5": 2.039,
-            "premium": 2.111,
-            "diesel": 2.211
-          },
-          "fx": {
-            "eurCzk": 24.37
-          }
-        },
         {
           "date": "2026-10-29",
           "cz": {
@@ -3029,29 +3141,29 @@
           "fx": {
             "eurCzk": 24.49
           }
+        },
+        {
+          "date": "2026-12-27",
+          "cz": {
+            "e10": 37.51,
+            "e5": 37.51,
+            "premium": 39.87,
+            "diesel": 39.439
+          },
+          "de": {
+            "e10": 1.777,
+            "e5": 1.833,
+            "premium": 1.907,
+            "diesel": 2.052
+          },
+          "fx": {
+            "eurCzk": 24.49
+          }
         }
       ]
     },
     "erzgebirge": {
       "entries": [
-        {
-          "date": "2026-10-28",
-          "cz": {
-            "e10": 44.167,
-            "e5": 44.167,
-            "premium": 46.567,
-            "diesel": 47.9
-          },
-          "de": {
-            "e10": 1.989,
-            "e5": 2.043,
-            "premium": 2.119,
-            "diesel": 2.208
-          },
-          "fx": {
-            "eurCzk": 24.37
-          }
-        },
         {
           "date": "2026-10-29",
           "cz": {
@@ -4113,29 +4225,29 @@
           "fx": {
             "eurCzk": 24.49
           }
+        },
+        {
+          "date": "2026-12-27",
+          "cz": {
+            "e10": 38.363,
+            "e5": 38.363,
+            "premium": 40.763,
+            "diesel": 39.147
+          },
+          "de": {
+            "e10": 1.803,
+            "e5": 1.861,
+            "premium": 1.933,
+            "diesel": 2.045
+          },
+          "fx": {
+            "eurCzk": 24.49
+          }
         }
       ]
     },
     "dresden": {
       "entries": [
-        {
-          "date": "2026-10-28",
-          "cz": {
-            "e10": 44.002,
-            "e5": 44.002,
-            "premium": 46.522,
-            "diesel": 48.278
-          },
-          "de": {
-            "e10": 1.957,
-            "e5": 2.017,
-            "premium": 2.087,
-            "diesel": 2.204
-          },
-          "fx": {
-            "eurCzk": 24.37
-          }
-        },
         {
           "date": "2026-10-29",
           "cz": {
@@ -5197,29 +5309,29 @@
           "fx": {
             "eurCzk": 24.49
           }
+        },
+        {
+          "date": "2026-12-27",
+          "cz": {
+            "e10": 37.333,
+            "e5": 37.333,
+            "premium": 39.644,
+            "diesel": 39.311
+          },
+          "de": {
+            "e10": 1.79,
+            "e5": 1.845,
+            "premium": 1.92,
+            "diesel": 2.021
+          },
+          "fx": {
+            "eurCzk": 24.49
+          }
         }
       ]
     },
     "oberlausitz": {
       "entries": [
-        {
-          "date": "2026-10-28",
-          "cz": {
-            "e10": 43.21,
-            "e5": 43.21,
-            "premium": 46.45,
-            "diesel": 47.59
-          },
-          "de": {
-            "e10": 1.971,
-            "e5": 2.017,
-            "premium": 2.101,
-            "diesel": 2.191
-          },
-          "fx": {
-            "eurCzk": 24.37
-          }
-        },
         {
           "date": "2026-10-29",
           "cz": {
@@ -6277,6 +6389,24 @@
             "e5": 1.846,
             "premium": 1.924,
             "diesel": 2.034
+          },
+          "fx": {
+            "eurCzk": 24.49
+          }
+        },
+        {
+          "date": "2026-12-27",
+          "cz": {
+            "e10": 37.079,
+            "e5": 37.079,
+            "premium": 39.999,
+            "diesel": 38.969
+          },
+          "de": {
+            "e10": 1.782,
+            "e5": 1.836,
+            "premium": 1.912,
+            "diesel": 2.031
           },
           "fx": {
             "eurCzk": 24.49
