@@ -1,6 +1,6 @@
 # Tankpreise Grenzvergleich
 
-**Version 3.0.4** · [Changelog](CHANGELOG.md)
+**Version 3.0.5** · [Changelog](CHANGELOG.md)
 
 Vergleicht echte Tankstellenpreise im deutsch-tschechischen Grenzgebiet – wählbar nach Region (Grenzgebiet Sachsen-Vogtland, Grenzgebiet Bayern-Oberfranken, Grenzgebiet Sachsen-Erzgebirge, Grenzgebiet Sachsen-Dresden/Osterzgebirge oder Grenzgebiet Sachsen-Oberlausitz) und Kraftstoff, inklusive Kronen-Euro-Umrechnung, Preisverlauf und Google-Maps-Links zu jeder Station.
 
@@ -27,13 +27,13 @@ Vergleicht echte Tankstellenpreise im deutsch-tschechischen Grenzgebiet – wäh
 
 ## Aktualisierung
 
-**Vollautomatisch auf tanken.wecosys.com:** Ein GitHub-Actions-Workflow (`.github/workflows/update-prices.yml`, mehrmals täglich; die genauen Zeiten schwanken je nach GitHub-Auslastung) ruft Tankerkönig und mbenzin.cz neu ab, schreibt [`data.json`](data.json) und committet die Änderung – läuft komplett auf GitHub-Servern, unabhängig von jedem lokalen Rechner. Der Tankerkönig-API-Key liegt als GitHub-Actions-Secret (`TANKERKOENIG_API_KEY`), nie im Klartext im Repo.
+**Vollautomatisch auf tanken.wecosys.com:** Ein GitHub-Actions-Workflow (`.github/workflows/update-prices.yml`, täglich um 07:00, 13:00 und 19:00 Uhr deutscher Zeit) ruft Tankerkönig und mbenzin.cz neu ab, schreibt [`data.json`](data.json) und committet die Änderung – läuft komplett auf GitHub-Servern, unabhängig von jedem lokalen Rechner. Der Tankerkönig-API-Key liegt als GitHub-Actions-Secret (`TANKERKOENIG_API_KEY`), nie im Klartext im Repo.
 
 `index.html` lädt `data.json` per `fetch()` beim Seitenaufruf; schlägt das fehl (z. B. lokal ohne Server), zeigt die Seite den eingebetteten Stand vom letzten `git push`.
 
 **Claude Artifact:** Kann aus Sandbox-Gründen nicht selbst durch GitHub Actions aktualisiert werden (kein Zugriff auf die Artifact-Datenbank von außerhalb). Bleibt auf manuelle Aktualisierung im Chat mit Claude ("aktualisiere die Preise") angewiesen. Eine früher eingerichtete Cloud-Routine dafür wurde deaktiviert, da unbeaufsichtigte Datenbank-Schreibzugriffe an einem nicht umgehbaren Freigabe-Dialog scheitern (Plattform-Limitierung).
 
-**Pünktliche Auslösung:** GitHubs Cron-Scheduler ist nur "best effort" – seit 30.09.2026 feuern Läufe 2–5 Stunden zu spät, einzelne Slots (05:17 und 08:23 UTC) gar nicht. Deshalb stößt zusätzlich [cron-job.org](https://cron-job.org/) den Workflow per `workflow_dispatch` zu festen Zeiten an (07:00, 13:00, 19:00 Europe/Berlin); die GitHub-Crons bleiben als Sicherheitsnetz, eine Concurrency-Sperre verhindert parallele Läufe. Einrichtung:
+**Auslösung:** [cron-job.org](https://cron-job.org/) startet den Workflow per `workflow_dispatch` um 07:00, 13:00 und 19:00 Uhr (Europe/Berlin). GitHubs eigener Cron-Scheduler wurde entfernt, weil er seit Herbst 2026 Stunden zu spät oder gar nicht feuerte. Fällt der externe Auslöser aus (z. B. abgelaufenes Token), gibt es keine automatische Aktualisierung mehr; cron-job.org meldet das per E-Mail. Einrichtung:
 
 - URL: `POST https://api.github.com/repos/wecosys/Tankstellen-App/actions/workflows/update-prices.yml/dispatches`
 - Header: `Authorization: Bearer <Token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
@@ -55,9 +55,9 @@ Dabei musste am Hostnamen `tanken` zunächst der bestehende A-Record sowie die v
 - [`index.html`](index.html) – die App (wird über GitHub Pages unter `tanken.wecosys.com` ausgeliefert und als Claude-Artifact-Fragment veröffentlicht)
 - [`favicon.svg`](favicon.svg) – Logo/Favicon, Hell-/Dunkelmodus-fähig
 - [`BESCHREIBUNG.md`](BESCHREIBUNG.md) – einfache Nutzer-Beschreibung, aus der App heraus verlinkt ("ⓘ Über diese App")
-- [`data.json`](data.json) – aktuelle Preisdaten, täglich per GitHub Action aktualisiert
+- [`data.json`](data.json) – aktuelle Preisdaten, 3× täglich per GitHub Action aktualisiert
 - [`scripts/update_prices.py`](scripts/update_prices.py) – holt die Preise (Tankerkönig + mbenzin.cz) und schreibt `data.json`
-- [`.github/workflows/update-prices.yml`](.github/workflows/update-prices.yml) – täglicher Automatisierungs-Workflow
+- [`.github/workflows/update-prices.yml`](.github/workflows/update-prices.yml) – Automatisierungs-Workflow (3× täglich)
 - [`CHANGELOG.md`](CHANGELOG.md) – Versionshistorie
 - [`CNAME`](CNAME) – Custom-Domain-Konfiguration für GitHub Pages (Inhalt: `tanken.wecosys.com`)
 - [`.claude/launch.json`](.claude/launch.json) – Konfiguration, um `index.html` lokal per Claude Code Browser-Preview zu öffnen

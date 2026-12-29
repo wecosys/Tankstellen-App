@@ -1,22 +1,12 @@
 name: Update fuel prices
 
 on:
-  schedule:
-    # GitHub Actions cron is always UTC (no daylight-saving shift) and the
-    # scheduler is best-effort: since 2026-09-30 runs fire hours late and the
-    # 05:00 slot was repeatedly skipped. GitHub advises against :00 start
-    # times (peak load), so the minutes are deliberately odd, and one extra
-    # catch-up run sits mid-morning. Runs only commit when data changed.
-    # Observed 2026-10-01..14: the 05:17 and 08:23 slots never fired at all and
-    # the others drift 2-5 h, so these crons are only a safety net; punctual
-    # runs come from the external workflow_dispatch trigger.
-    - cron: "17 5 * * *"   # ~07:17 Europe/Berlin (CEST) - morning
-    - cron: "23 8 * * *"   # ~10:23 - catch-up if the morning run was skipped
-    - cron: "41 11 * * *"  # ~13:41 - after Germany's 12:00 price-change window
-    - cron: "23 17 * * *"  # ~19:23 - evening
-  workflow_dispatch: {}   # primary trigger: cron-job.org calls this at 07:00/13:00/19:00 Berlin time
+  # Only trigger: cron-job.org calls workflow_dispatch daily at 07:00, 13:00 and
+  # 19:00 Europe/Berlin. GitHub's own `schedule` was removed (2026-12-29): since
+  # autumn 2026 it fired hours late or not at all, adding random extra runs.
+  workflow_dispatch: {}
 
-# External trigger and the (late) GitHub cron may fire close together: never run two at once.
+# A manual run and the external trigger may fire close together: never run two at once.
 concurrency:
   group: update-prices
   cancel-in-progress: false
@@ -28,9 +18,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          ref: main   # a queued run must see the previous run's commit, not the trigger-time SHA
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -53,4 +45,5 @@ jobs:
           fi
           git add data.json
           git commit -m "Update fuel prices ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git pull --rebase   # code may have been pushed while this run was fetching
           git push

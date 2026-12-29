@@ -4,6 +4,17 @@ Alle nennenswerten Änderungen an diesem Projekt werden hier dokumentiert.
 Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/1.0.0/),
 Versionierung nach [SemVer](https://semver.org/lang/de/).
 
+## [3.0.5] - 2026-12-29
+
+### Geändert
+- **Feste Aktualisierungszeiten:** 07:00, 13:00 und 19:00 Uhr (deutscher Zeit), ausgelöst durch cron-job.org (seit 26.10. eingerichtet, seitdem stabil). GitHubs eigener Cron wurde entfernt, weil er unregelmäßige Zusatzläufe erzeugte. Footer und Beschreibung nennen die Zeiten wieder.
+- Workflow auf `actions/checkout@v7` und `actions/setup-python@v7` gehoben (Node-20-Warnung).
+- Projekt-Doku unter `docs/helixnotes/`.
+
+### Behoben
+- **Zwei abgewiesene Pushes** (16.11., 21.12.): Der Workflow checkt jetzt den aktuellen Stand von `main` aus und führt vor dem Push ein Rebase aus.
+- **CZ-Seite ohne Daten** (24.–26.10.): mbenzin.cz hatte ein Quellen-Label in das Preisfeld eingefügt; der Parser liest jetzt nur die Zahl, und eine Region ohne Stationen überschreibt die letzten Daten nicht mehr.
+
 ## [3.0.4] - 2026-10-09
 
 ### Behoben

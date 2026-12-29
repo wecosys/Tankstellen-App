@@ -30,7 +30,7 @@ Zwei kleine Diagramme zeigen, wie sich die Preise in den letzten 14 Tagen entwic
 - **Deutschland:** [Tankerkönig](https://creativecommons.tankerkoenig.de/) – echte Live-Stationsdaten
 - **Tschechien:** [mbenzin.cz](https://www.mbenzin.cz/) – aktuelle Stationspreise
 - **Wechselkurs:** [frankfurter.dev](https://frankfurter.dev/) (EZB-Referenzkurs)
-- Automatische Aktualisierung mehrmals täglich (die genauen Zeiten schwanken je nach Auslastung des Hosting-Dienstes)
+- Automatische Aktualisierung auf tanken.wecosys.com täglich um 07:00, 13:00 und 19:00 Uhr (deutscher Zeit)
 
 Alle Preise sind Momentaufnahmen; regionale und tagesaktuelle Abweichungen sind möglich.
 
